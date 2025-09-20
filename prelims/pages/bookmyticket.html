@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="../images/icon.png" type="image/png">
+
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <nav>
+            <div class="hamburger" id="hamburger">&#9776;</div>
+            <ul id="navMenu">
+                <li><a href="/"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor"
+                            class="bi bi-rocket-fill" viewBox="0 0 16 16">
+                            <path
+                                d="M10.175 1.991c.81 1.312 1.583 3.43 1.778 6.819l1.5 1.83A2.5 2.5 0 0 1 14 12.202V15.5a.5.5 0 0 1-.9.3l-1.125-1.5c-.166-.222-.42-.4-.752-.57-.214-.108-.414-.192-.627-.282l-.196-.083C9.7 13.793 8.85 14 8 14s-1.7-.207-2.4-.635q-.101.044-.198.084c-.211.089-.411.173-.625.281-.332.17-.586.348-.752.57L2.9 15.8a.5.5 0 0 1-.9-.3v-3.298a2.5 2.5 0 0 1 .548-1.562l.004-.005L4.049 8.81c.197-3.323.969-5.434 1.774-6.756.466-.767.94-1.262 1.31-1.57a3.7 3.7 0 0 1 .601-.41A.55.55 0 0 1 8 0c.101 0 .17.027.25.064q.056.025.145.075c.118.066.277.167.463.315.373.297.85.779 1.317 1.537M9.5 6c0-1.105-.672-2-1.5-2s-1.5.895-1.5 2S7.172 8 8 8s1.5-.895 1.5-2" />
+                            <path
+                                d="M8 14.5c.5 0 .999-.046 1.479-.139L8.4 15.8a.5.5 0 0 1-.8 0l-1.079-1.439c.48.093.98.139 1.479.139" />
+                        </svg></a></li>
+                <li><a href="/pages/about.html">About</a></li>
+                <li><a href="">Book My Ticket</a></li>
+                <li><a href="/pages/myTickets.html">My Tickets</a></li>
+                <li><a href="/pages/contactUs.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="bmt">
+            <div class="modal-overlay" id="modal">
+                <div class="modal">
+                    <h1>Error⚠️</h1>
+                    <h3 id="modalContent">INVALID CONTENT</h3>
+                    <button onclick="closeModal()">Ok</button>
+                </div>
+            </div>
+
+            <form action="/pages/myTickets.html" class="bookMyTicketForm">
+                <h1>Book Your Ticket Now!</h1>
+                <div class="p">
+                    <label for="name">Full Name</label>
+                    <input type="text" autocomplete="off" id="name" name="name" placeholder="John Doe" required />
+                </div>
+                <div class="p">
+                    <label for="email">Email Address</label>
+                    <input type="email" autocomplete="off" id="email" name="email" placeholder="john@example.com"
+                        required />
+                </div>
+                <div class="p">
+                    <label for="age">Age</label>
+                    <input type="number" name="age" id="age" placeholder="Enter your age...">
+                </div>
+                <div class="p">
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="from" required>
+                        <option value="">-- Select Gender --</option>
+
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Others">Others</option>
+
+                    </select>
+                </div>
+                <div class="p">
+                    <label for="departureLocation">Departure Location</label>
+
+                    <select id="departureLocation" name="from" required>
+                        <option value="">-- Select Departure --</option>
+
+                        <!-- Earth Locations -->
+                        <optgroup label="Earth Spaceports For Space Travel">
+                            <option value="Kennedy Space Center">Kennedy Space Center (USA)</option>
+                            <option value="BaiKonur Cosmodrome">Baikonur Cosmodrome (Kazakhstan)</option>
+                            <option value="Guiana Space Centre">Guiana Space Centre (French Guiana)</option>
+                            <option value="Satish Dhawan Space Centre">Satish Dhawan Space Centre (India)</option>
+                            <option value="Vostochny Cosmodrome">Vostochny Cosmodrome (Russia)</option>
+                            <option value="Wenchang Space Launch Site">Wenchang Space Launch Site (China)</option>
+                            <option value="Starbase">Starbase (Texas, USA)</option>
+                        </optgroup>
+
+
+                    </select>
+
+                </div>
+                <div class="p">
+                    <label for="destinationLocation">Arrival Location</label>
+
+                    <select id="destinationLocation" name="from" required>
+                        <option value="">-- Select Destination --</option>
+
+                        <optgroup label="Moon Bases">
+                            <option value="Artemis Base Camp">Artemis Base Camp (South Pole)</option>
+                            <option value="Tranquility Hub">Tranquility Hub (Sea of Tranquility)</option>
+                            <option value="Lunar Gateway">Lunar Gateway (Orbit)</option>
+                            <option value="Tycho Outpost">Tycho Outpost (Tycho Crater)</option>
+                            <option value="Mare Imbrium Station">Mare Imbrium Station</option>
+                        </optgroup>
+                    </select>
+                </div>
+                <div class="p">
+                    <label for="departureDate">Date & Time Of Departure</label>
+
+                    <select id="departureDate" name="from" required>
+                        <option value="">-- Select Event Dates --</option>
+
+                        <optgroup label="From Earth Spaceports">
+                            <option value="27th July, 2025 at 03:00pm">27th July, 2025 at 03:00pm</option>
+                            <option value="28th July, 2025 at 04:00pm">28th July, 2025 at 04:00pm</option>
+                            <option value="30th July, 2025 at 11:00am">30th July, 2025 at 11:00am</option>
+                            <option value="31st July, 2025 at 01:00pm">31st July, 2025 at 01:00pm</option>
+                            <option value="2nd August, 2025 at 02:00pm">2nd August, 2025 at 02:00pm</option>
+                            <option value="3rd August, 2025 at 05:00pm">3rd August, 2025 at 05:00pm</option>
+                            <option value="6th August, 2025 at 10:00am">6th August, 2025 at 10:00am</option>
+                            <option value="7th August, 2025 at 07:00pm">7th August, 2025 at 07:00pm</option>
+                        </optgroup>
+                    </select>
+
+                </div>
+                <div class="p">
+                    <label for="etoa">Date & Time Of Arrival</label>
+                    <input type="text" autocomplete="off" id="etoa" name="etoa" value="" readonly />
+                </div>
+
+                <div class="p">
+                    <label for="notes">Special Requirements</label>
+                    <textarea id="notes" name="notes" placeholder="Allergies, accessibility, etc."></textarea>
+                </div>
+                <h3 style="color:white !important;width: 100%;text-align: center;">*After booking the ticket, click on
+                    the ticket
+                    to view all
+                    the details</h3>
+
+                <button type="submit" id="submitButton">Submit!</button>
+            </form>
+
+        </div>
+    </div>
+    <script src="../scripts/bookMyTicket.js"></script>
+</body>
+
+</html>
